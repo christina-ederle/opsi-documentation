@@ -67,7 +67,7 @@ Hereby is: +
 <lang> = The two char language abbreviation (de,en,fr,es,...)
 
 * `/batch` +
-Execute the given script with the batch GUI. The batch GUI has no possibility for user interaction. In combination with the option `/silent` there will be no GUI at all. If you call _opsi-script_ without the option `/batch` the interactive GUI ist started, which is designed for development end testing purposes.
+Execute the given script with the batch GUI. The batch GUI has no possibility for user interaction. In combination with the option `/silent` there will be no GUI at all. If you call _opsi-script_ without the option `/batch` the interactive GUI is started, which is designed for development end testing purposes.
 
 * `/testsyntax` (since 4.12.7.) +
 Execute the given script in 'testsyntax' mode.

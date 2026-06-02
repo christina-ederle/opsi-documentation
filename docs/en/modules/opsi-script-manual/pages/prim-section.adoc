@@ -110,7 +110,7 @@ see also : xref:cli-params.adoc#opsi-script-configs_force_min_loglevel[opsi-scri
 anchor:forceLogInAppendMode[]
 
 [[opsi-script-LogInAppendMode]]
-=== Logdatei im Append-Mode senden
+=== Send log file in append mode
 
 `forceLogInAppendMode =` <boolean value>   //since 4.12.3.6
 (default=false); if true, log will be send in append mode
